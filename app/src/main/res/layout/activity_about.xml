@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:id="@+id/imageProfile"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/studentphoto"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/textStudentName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your Full Name"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#392A48"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/textStudentId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Student ID: XXXX-XXXX"
+            android:textSize="16sp"
+            android:textColor="#666666"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/textCourse"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Course: ICT602 - Mobile Technology and Development"
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#E0E0E0"
+            android:layout_marginVertical="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="How to Use This App"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#392A48"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Select a month from the dropdown menu.\n\n2. Enter the number of electricity units used (1-1000 kWh).\n\n3. Adjust the rebate percentage using the slider (0-5%).\n\n4. Click 'CALCULATE' to see your total charges and final cost after rebate.\n\n5. Click 'SAVE TO DATABASE' to store the bill record.\n\n6. Click 'VIEW SAVED RECORDS' to see all saved bills.\n\n7. Tap on any record to view details, edit, or delete.\n\n8. Use the 'ABOUT' button to access this page anytime."
+            android:textSize="14sp"
+            android:textColor="#555555"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="24dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#E0E0E0"
+            android:layout_marginVertical="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="GitHub Repository"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#392A48"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/textGitHubLink"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="https://github.com/yourusername/ElectricityBillApp"
+            android:textSize="14sp"
+            android:textColor="#392A48"
+            android:autoLink="web"
+            android:clickable="true"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="© 2024 Aliah Ariffin. All Rights Reserved."
+            android:textSize="12sp"
+            android:textColor="#999999"
+            android:layout_marginTop="16dp" />
+
+    </LinearLayout>
+
+</ScrollView>
